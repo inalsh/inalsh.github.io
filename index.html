@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="A portfolio website showcasing my projects and skills.">
+        <title>Inal's Portfolio</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" type="image/png" href="images/cloud_logo_blue.png">
+    </head>
+    <body>
+        <header>
+            <h1>My Portfolio</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#aboutme">About Me</a></li>
+                    <li><a href="#myskills">My Skills</a></li>
+                    <li><a href="#myprojects">My Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#education">Education</a></li>
+                </ul>
+                <a href="images/cv_inal.pdf (1).pdf" target="_blank">My CV</a>
+            </nav>
+        </header> 
+        <main>
+            <section id="home">
+                <h2>Hi, I'm Inal Shishikhanov</h2>
+                <h3>Welcome to my portfolio</h3>
+                <p>Welcome to my student portfolio! Here you'll find my projects, my skills and my journey as a Computer Science student. I hope you enjoy exploring my work!</p>
+                <img src="images/cv_photo.jpg" alt="Photo of Inal Shishikhanov">
+            </section>
+            <section id="aboutme">
+                <h2>About Me</h2>
+                <p>I'm a second-year student in the Bachelor's program in Computer Science (BUT Informatique) at the IUT of Annecy. After three years of studying economics, I discovered my passion for programming and decided to switch to Computer Science. I'm curious and motivated, and I'm especially passionate about web development and cybersecurity. I love building websites, developing programs and finding creative solutions to problems. Every new project helps me grow my skills and learn how technology really works behind the scenes.</p>
+                <div class="contact">
+                    <a href="mailto:inalshk1@gmail.com" aria-label="Email">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/inal-shishikhanov/" target="_blank" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/inalsh" target="_blank" aria-label="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                </div>
+            </section>
+            <section id="myskills">
+                <h2>My Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <img src="https://i.pinimg.com/1200x/08/bf/6d/08bf6d346f485227b732204a34a2095f.jpg" alt="HTML5">
+                        <p>HTML</p>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://i.pinimg.com/1200x/39/d8/97/39d897b25f0ec8cf71dbbdb50231171a.jpg" alt="CSS3">
+                        <p>CSS</p>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://i.pinimg.com/736x/85/51/e2/8551e2939759ccdfd6fb561c0cdc6de6.jpg" alt="JavaScript">
+                        <p>JavaScript</p>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://i.pinimg.com/736x/f6/24/fa/f624faf204e8bc372f1bb0373d39da84.jpg" alt="C#">
+                        <p>C#</p>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://i.pinimg.com/1200x/f2/b5/b9/f2b5b99f75e6f4d1337a9b7afc7fc7c0.jpg" alt="PHP">
+                        <p>PHP</p>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://i.pinimg.com/1200x/ed/94/e3/ed94e3e6fae5dd09cd8f7652f4a01c3d.jpg" alt="Laravel">
+                        <p>Laravel</p>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://i.pinimg.com/736x/4a/00/c6/4a00c62cc7372a4cfcb9688299ed51a6.jpg" alt="Python">
+                        <p>Python</p>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://i.pinimg.com/1200x/a7/17/ea/a717eafa290bf333c4dd1c86076c5b9e.jpg" alt="Node.js">
+                        <p>Node.js</p>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://i.pinimg.com/1200x/dd/bd/aa/ddbdaa71dd2e6bd36ca4f9ff5acc2195.jpg" alt="PostgreSQL">
+                        <p>PostgreSQL</p>
+                    </div>
+                    <div class="skill-card">
+                        <img src="https://i.pinimg.com/1200x/92/b6/52/92b6525bad11d0df5ff0f18bfe5bceb0.jpg" alt="MongoDB">
+                        <p>MongoDB</p>
+                    </div>
+                </div>
+            </section>
+            <section id="myprojects">
+                <h2>My Projects</h2>
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="html">HTML</button>
+                    <button class="filter-btn" data-filter="css">CSS</button>
+                    <button class="filter-btn" data-filter="javascript">JavaScript</button>
+                    <button class="filter-btn" data-filter="bootstrap">Bootstrap</button>
+                    <button class="filter-btn" data-filter="laravel">Laravel</button>
+                    <button class="filter-btn" data-filter="postgresql">PostgreSQL</button>
+                    <button class="filter-btn" data-filter="python">Python</button>
+                </div>
+                <div class="project-grid">
+                    <div class="project-card case-study" data-tech="html css laravel postgresql">
+                        <img class="project-img" src="images/benevolt.png" alt="Screenshot of the Benevolt database model">
+                        <div>
+                            <p class="label">Case study</p>
+                            <h3>Benevolt <span class="badge">In progress</span></h3>
+                            <ul class="project-meta">
+                                <li><i class="fa-regular fa-calendar"></i> October 2026 – present</li>
+                                <li><i class="fa-solid fa-building-columns"></i> University project (SAE 3.01, BUT 2)</li>
+                                <li><i class="fa-solid fa-users"></i> Team of 4 students</li>
+                            </ul>
+                            <h4>Context</h4>
+                            <p>Non-profit organizations often struggle to find volunteers, and volunteers don't always know where they can help. Our goal is to build a web application where organizations post missions and volunteers can apply to take part in them.</p>
+                            <h4>My role</h4>
+                            <p>I designed the database: first the UML diagrams, then the conceptual and logical data models, and finally the SQL scripts in PostgreSQL. I'm now working on the development of the website with Laravel.</p>
+                            <h4>Challenges</h4>
+                            <p>The platform has different types of users (organizations, volunteers, administrators) with many links between them, so the main challenge was to keep the database consistent and easy to use for the whole team.</p>
+                            <h4>Results</h4>
+                            <p>A database of more than 50 tables with a test dataset, which the team now uses to develop the website.</p>
+                            <h4>What I learned</h4>
+                            <p>I learned how to model a real-world problem, how to work in a team with shared tools like Git, and why a good database design saves a lot of time later.</p>
+                            <div class="tags">
+                                <span>HTML</span><span>CSS</span><span>Laravel</span><span>PostgreSQL</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card" data-tech="html css javascript">
+                        <img class="project-img" src="images/portfolio.png" alt="Screenshot of this portfolio">
+                        <h3>This Portfolio</h3>
+                        <ul class="project-meta">
+                            <li><i class="fa-regular fa-calendar"></i> November 2026</li>
+                            <li><i class="fa-solid fa-user"></i> Personal project · English class</li>
+                        </ul>
+                        <p>The website you are visiting right now! I built it from scratch for my English class to present my projects, my experience and my skills. I designed a simple, responsive layout and added a technology filter in JavaScript.</p>
+                        <div class="tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="project-card" data-tech="html css javascript">
+                        <img class="project-img" src="images/go_game.jpg" alt="Screenshot of the Go game">
+                        <h3>Go Game</h3>
+                        <ul class="project-meta">
+                            <li><i class="fa-regular fa-calendar"></i> February 2026 · 2 weeks</li>
+                            <li><i class="fa-solid fa-building-columns"></i> University project · Pair work</li>
+                        </ul>
+                        <p>An interactive Go game that I built with a classmate as a pair project. The game handles stone captures and score calculation, and you can play against a friend or against an AI with several difficulty levels. This project helped me improve my JavaScript skills and learn how to design game logic.</p>
+                        <div class="tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="project-card" data-tech="html css bootstrap">
+                        <img class="project-img" src="images/restaurant.jpg" alt="Screenshot of the restaurant website">
+                        <h3>Restaurant Website</h3>
+                        <ul class="project-meta">
+                            <li><i class="fa-regular fa-calendar"></i> October 2025 · 2 weeks</li>
+                            <li><i class="fa-solid fa-building-columns"></i> University project · Pair work</li>
+                        </ul>
+                        <p>A showcase website for a restaurant, presenting its menu, its atmosphere and its contact information. This project helped me practice page layout and responsive design with HTML, CSS and Bootstrap.</p>
+                        <div class="tags">
+                            <span>HTML</span><span>CSS</span><span>Bootstrap</span>
+                        </div>
+                    </div>
+                    <div class="project-card" data-tech="python">
+                        <img class="project-img" src="images/blackjack.png" alt="Screenshot of the Blackjack game">
+                        <h3>Blackjack</h3>
+                        <ul class="project-meta">
+                            <li><i class="fa-regular fa-calendar"></i> November 2025</li>
+                            <li><i class="fa-solid fa-building-columns"></i> University project</li>
+                        </ul>
+                        <p>A Blackjack card game played against the dealer, following the classic rules of the game. This project helped me strengthen my Python skills, especially with game logic and handling user input.</p>
+                        <div class="tags">
+                            <span>Python</span>
+                        </div>
+                    </div>
+                    <div class="project-card" data-tech="python">
+                        <img class="project-img" src="images/space_game.png" alt="Screenshot of the Interstellar Journey game">
+                        <h3>Interstellar Journey</h3>
+                        <ul class="project-meta">
+                            <li><i class="fa-regular fa-calendar"></i> January 2026</li>
+                            <li><i class="fa-solid fa-building-columns"></i> University project</li>
+                        </ul>
+                        <p>A space travel game where the player explores the galaxy and makes choices to complete their journey. This project taught me how to structure a larger program in Python.</p>
+                        <div class="tags">
+                            <span>Python</span>
+                        </div>
+                    </div>
+                </div>
+                <p class="no-result" hidden>No project uses this technology yet.</p>
+            </section>
+            <section id="experience">
+                <h2>Experience</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span class="date">2024 – 2025 · 10 months</span>
+                        <h3>Student Ambassador</h3>
+                        <p class="place">Université Toulouse Capitole</p>
+                        <p>I presented the university and the AES program to high school students and their families at education fairs and open days.</p>
+                        <div class="tags">
+                            <span>Public speaking</span><span>Oral communication</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="education">
+                <h2>Education</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span class="date">2026 – 2027</span>
+                        <h3>Second Year of Bachelor's in Computer Science (BUT Informatique)</h3>
+                        <p>IUT of Annecy – Université Savoie Mont Blanc</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="date">2025 – 2026</span>
+                        <h3>Third Year of Bachelor's in Applied Mathematics and Social Sciences (L3 MIASHS – MIAGE track)</h3>
+                        <p>Université Toulouse Capitole</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="date">2022 – 2025</span>
+                        <h3>Bachelor's in Economic and Social Administration (Licence AES – Economics and Society track)</h3>
+                        <p>Université Toulouse Capitole</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="date">2022</span>
+                        <h3>French Baccalaureate (High School Diploma)</h3>
+                        <p>Majors: History, Geography, Geopolitics and Political Science; Economics and Social Sciences; English Literature and Culture – Lycée Bellevue, Toulouse</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>
