@@ -1,6 +1,3 @@
-# inalsh.github.io
-My personal portfolio website, built with HTML, CSS and JavaScript.
-
 # Inal Shishikhanov – Portfolio
 
 My personal portfolio website, built from scratch for my English class at the IUT of Annecy (BUT Informatique, 2nd year).
